@@ -23,7 +23,7 @@ jobs:
   docs:
     permissions:
       contents: write
-    uses: matt-riley/matt-riley-ci/.github/workflows/nvim-docs.yml@480e0209d39349b304772856be911b9479237c9f # v4.3.0
+    uses: matt-riley/matt-riley-ci/.github/workflows/nvim-docs.yml@73f1684bb6cf66addb5e70c3985271385ef83468 # v4.3.0
     with:
       commit-message: "chore(docs): regenerate vim help"
       file-pattern: doc/*.txt
